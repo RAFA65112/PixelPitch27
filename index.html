@@ -176,12 +176,13 @@
     </div>
 
     <script>
-        const proto = "https:" + "//";
-        const repo = proto + "https://github.com";
-        document.getElementById("btn-android").href = repo + "download/v1.0.0/PixelPitch27_v1.0.0.apk";
-        document.getElementById("btn-windows").href = repo + "download/v1.0.0/PixelPitch27_v1.0.0_Win.zip";
-        document.getElementById("btn-release").href = repo + "tag/v1.0.0";
-        const tg = proto + "t.me/PixelPitch27";
+        const u = "rafa-indiedev";
+        const r = "PixelPitch27";
+        const base = "https://" + "github" + ".com/" + u + "/" + r + "/releases/";
+        document.getElementById("btn-android").href = base + "download/v1.0.0/PixelPitch27_v1.0.0.apk";
+        document.getElementById("btn-windows").href = base + "download/v1.0.0/PixelPitch27_v1.0.0_Win.zip";
+        document.getElementById("btn-release").href = base + "tag/v1.0.0";
+        const tg = "https://" + "t" + ".me/" + r;
         document.getElementById("tg-nav").href = tg;
         document.getElementById("tg-foot").href = tg;
     </script>
