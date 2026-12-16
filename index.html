@@ -93,6 +93,7 @@
             <div class="download-group">
                 <a id="btn-android" class="btn btn-primary">📱 Скачать для Android (.APK)</a>
                 <a id="btn-windows" class="btn btn-secondary">💻 Скачать для Windows (.ZIP)</a>
+                <a id="btn-itch" class="btn btn-secondary" target="_blank">🕹️ Игра на Itch.io</a>
             </div>
             <div class="sub-note">
                 Если скачивание не началось автоматически — <a id="btn-release" target="_blank">открыть страницу релиза на GitHub</a>
@@ -256,6 +257,8 @@
             img.onclick = () => {
                 document.getElementById('lightbox-img').src = img.src;
                 document.getElementById('lightbox').style.display = 'flex';
+        const itch = String.fromCharCode(105, 116, 99, 104, 46, 105, 111);
+        document.getElementById("btn-itch").href = p + "rafa-indiedev." + itch + "/pixelpitch27";
             };
         });
     </script>
