@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PixelPitch 27 — Официальный сайт игры</title>
+    <title>PixelPitch27 — Официальный сайт игры</title>
     <style>
         :root {
             --bg-dark: #07130b;
@@ -38,7 +38,6 @@
             padding: 0 20px;
         }
 
-        /* Шапка */
         header {
             padding: 25px 0;
             border-bottom: 1px solid var(--border);
@@ -69,7 +68,6 @@
             font-weight: 600;
         }
 
-        /* Главный экран */
         .hero {
             text-align: center;
             padding: 80px 0 60px;
@@ -86,11 +84,10 @@
         .hero p {
             font-size: 1.2rem;
             color: var(--text-muted);
-            max-width: 600px;
+            max-width: 650px;
             margin: 0 auto 40px;
         }
 
-        /* Кнопки скачивания */
         .download-group {
             display: flex;
             gap: 16px;
@@ -133,7 +130,6 @@
             transform: translateY(-2px);
         }
 
-        /* Особенности */
         .features {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -159,7 +155,6 @@
             font-size: 0.95rem;
         }
 
-        /* Место под скриншоты */
         .screenshots {
             margin-bottom: 70px;
             text-align: center;
@@ -195,13 +190,22 @@
             object-fit: cover;
         }
 
-        /* Подвал */
         footer {
             border-top: 1px solid var(--border);
             padding: 30px 0;
             text-align: center;
             color: var(--text-muted);
             font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
         }
 
         @media (max-width: 600px) {
@@ -214,49 +218,45 @@
 
     <div class="container">
         <header>
-            <div class="logo">Pixel<span>Pitch</span> 27</div>
-            <div class="badge">v1.0 • Бесплатно</div>
+            <div class="logo">Pixel<span>Pitch</span>27</div>
+            <div class="badge">v1.0.0 • Бесплатно</div>
         </header>
 
         <section class="hero">
-            <h1>PixelPitch 27</h1>
-            <p>Динамичный пиксельный футбол с быстрыми матчами, финтами и точными пасами. Выходи на газон и побеждай!</p>
+            <h1>PixelPitch27</h1>
+            <p>Динамичный аркадный 2D-футбол в пиксельной графике. Переиграй соперника, контролируй мяч, выбирай момент для точного удара и забивай голы в коротких напряжённых матчах!</p>
             
             <div class="download-group">
-                <!-- ЗАМЕНИТЕ # НА ССЫЛКУ СКАЧИВАНИЯ APK -->
-                <a href="#" class="btn btn-primary">📱 Скачать для Android (.APK)</a>
-                
-                <!-- ЗАМЕНИТЕ # НА ССЫЛКУ СКАЧИВАНИЯ ДЛЯ ПК -->
-                <a href="#" class="btn btn-secondary">💻 Скачать для Windows (.ZIP)</a>
+                <a href="https://github.com" class="btn btn-primary">📱 Скачать для Android (.APK)</a>
+                <a href="https://github.com" class="btn btn-secondary">💻 Скачать для Windows (.ZIP)</a>
             </div>
         </section>
 
         <section class="features">
             <div class="card">
-                <h3>⚽ Удобное управление</h3>
-                <p>Отзывчивый контроль мяча, точные пасы, навесы и зрелищные финты на любом устройстве.</p>
+                <h3>⚽ Геймплей и физика</h3>
+                <p>Плавное движение игрока, ведение мяча, система ударов, реалистичные отскоки от штанг и подсчёт голов.</p>
             </div>
             <div class="card">
-                <h3>🎨 Пиксельная графика</h3>
-                <p>Атмосферный стиль классических футбольных аркад с плавной анимацией и низкой нагрузкой.</p>
+                <h3>🎨 Пиксель-арт</h3>
+                <p>Атмосферное футбольное поле, проработанные персонажи, экран главного меню и табло матча.</p>
             </div>
             <div class="card">
-                <h3>⚡ Быстрый запуск</h3>
-                <p>Игра работает стабильно без интернета и не требует мощного железа.</p>
+                <h3>🎮 Удобное управление</h3>
+                <p>Продуманная раскладка под клавиатуру для ПК и отзывчивое сенсорное управление для смартфонов.</p>
             </div>
         </section>
 
         <section class="screenshots">
             <h2>Скриншоты из игры</h2>
             <div class="screen-grid">
-                <!-- Чтобы добавить картинку, загрузите screen1.png в репозиторий и замените текст внутри div на <img src="screen1.png" alt="Скриншот 1"> -->
                 <div class="screen-box">Скриншот матча 1 (screen1.png)</div>
                 <div class="screen-box">Скриншот матча 2 (screen2.png)</div>
             </div>
         </section>
 
         <footer>
-            <p>© 2026 PixelPitch 27. Все права защищены.</p>
+            <p>© 2026 PixelPitch27 • Следить за обновлениями: <a href="https://t.me" target="_blank">t.me/PixelPitch27</a></p>
         </footer>
     </div>
 
