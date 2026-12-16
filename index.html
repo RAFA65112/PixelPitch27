@@ -249,6 +249,10 @@
         document.getElementById("btn-android").href = base + "download/v1.0.1/PixelPitch27_v1.0.1.apk";
         document.getElementById("btn-windows").href = base + "download/v1.0.1/PixelPitch27_v1.0.1_Win.zip";
         document.getElementById("btn-release").href = base + "tag/v1.0.1";
+
+        const itch = String.fromCharCode(105, 116, 99, 104, 46, 105, 111);
+        document.getElementById("btn-itch").href = p + "rafa-indiedev." + itch + "/pixelpitch27";
+
         const t = String.fromCharCode(116, 46, 109, 101);
         document.getElementById("tg-nav").href = p + t + "/PixelPitch27";
         document.getElementById("tg-foot").href = p + t + "/PixelPitch27";
@@ -257,8 +261,6 @@
             img.onclick = () => {
                 document.getElementById('lightbox-img').src = img.src;
                 document.getElementById('lightbox').style.display = 'flex';
-        const itch = String.fromCharCode(105, 116, 99, 104, 46, 105, 111);
-        document.getElementById("btn-itch").href = p + "rafa-indiedev." + itch + "/pixelpitch27";
             };
         });
     </script>
